@@ -166,6 +166,9 @@ Role assignment prerequisites for Entra sign-in on Azure VMs.
 
 <https://learn.microsoft.com/en-us/entra/identity/devices/howto-vm-sign-in-azure-ad-windows#configure-role-assignments-for-the-vm>
 
+![alt text](image_rdp1.png)
+![alt text](image_rdp2.png)
+
 ### Managed identity with Azure KeyVault
 
 > see [path3_lab16_t5_keyvault.ps1]
