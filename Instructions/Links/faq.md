@@ -174,6 +174,8 @@ Role assignment prerequisites for Entra sign-in on Azure VMs.
 > see [path3_lab16_t5_keyvault.ps1]
 <https://learn.microsoft.com/en-us/azure/frontdoor/managed-identity>
 
+![alt text](image_managed_identity.png)
+
 ### App Registration Example
 
 > Platform: Single-page application, mobile and desktop applications, iOS/macOS, Android
