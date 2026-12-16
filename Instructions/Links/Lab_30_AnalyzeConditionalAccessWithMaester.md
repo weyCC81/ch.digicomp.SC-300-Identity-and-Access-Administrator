@@ -46,7 +46,10 @@ Maester is an open-source PowerShell framework for testing Microsoft 365 securit
    # > https://github.com/PowerShell/PowerShell/releases/download/v7.6.6/PowerShell-7.6.6-win-x64.msi
    ```
 
-   <!-- winget install --id Microsoft.PowerShell --source winget -->
+   <!--
+    winget install --id Microsoft.PowerShell --source winget 
+    winget install --id Microsoft.PowerShell --version 7.4.6
+   -->
 
 1. Confirm the version is at least **7.4**. Windows PowerShell 5.1 is not supported.
 
